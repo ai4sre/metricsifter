@@ -31,5 +31,5 @@ reason = "experiments extra pinned below 1.2 for the PyRCA revision of the paper
 # here only through matplotlib (dev/viz extras), which does not use ImageMath,
 # and metricsifter never imports it. Drop this entry when a fix can be locked.
 id = "GHSA-rr9w-vmjp-9cg9"
-effectiveUntil = 2027-02-28
+ignoreUntil = 2027-02-28
 reason = "No fixed Pillow release yet; dev/viz dependency that never runs ImageMath on untrusted images"
