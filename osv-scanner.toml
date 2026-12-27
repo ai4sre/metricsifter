@@ -24,3 +24,12 @@ ecosystem = "PyPI"
 vulnerability.ignore = true
 effectiveUntil = 2027-05-01
 reason = "experiments extra pinned below 1.2 for the PyRCA revision of the paper; not installed by dev or CI"
+
+[[IgnoredVulns]]
+# Pillow 13.0.0, the latest release, is affected too and no fixed release
+# exists yet. The advisory needs ImageMath on an untrusted image; Pillow is
+# here only through matplotlib (dev/viz extras), which does not use ImageMath,
+# and metricsifter never imports it. Drop this entry when a fix can be locked.
+id = "GHSA-rr9w-vmjp-9cg9"
+effectiveUntil = 2027-02-28
+reason = "No fixed Pillow release yet; dev/viz dependency that never runs ImageMath on untrusted images"
