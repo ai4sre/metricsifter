@@ -1,9 +1,9 @@
 {
   "repository": "ai4sre/metricsifter/complexity",
   "ref": "refs/heads/main",
-  "commit": "c0d8f60cf6487ea45daabdab4770024a19b7c305",
+  "commit": "e02c105f06e5a1c5f3e702dd14bd5bd9e219423e",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-12-27T03:10:23.002582812Z",
+  "timestamp": "2026-12-28T11:54:07.749800963Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
